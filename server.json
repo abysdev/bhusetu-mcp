@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "in.bhusetu/bhusetu",
+  "title": "BhuSetu land data (India)",
+  "description": "Read-only Indian land data: villages, plot area and boundary, unit conversion. No owner data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bhusetu.in/mcp/",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://bhusetu.in/api/mcp" }
+  ]
+}
