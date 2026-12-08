@@ -1,5 +1,7 @@
 # BhuSetu MCP server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/abysdev-bhusetu-mcp-c47sjj?v=0ccdd23646ab97ea72108fb64eae4c77)](https://m8ven.ai/mcp/abysdev-bhusetu-mcp-c47sjj?s=readme)
+
 Read-only Indian land data for AI assistants: find villages, locate the village at a GPS point, get a plot's number, area and simplified boundary, check data coverage by state, convert land-area units, and get a guide to each state's official land-record portal.
 
 No owner or personal record data is provided. All tools are read-only.
